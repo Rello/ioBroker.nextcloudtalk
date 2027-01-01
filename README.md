@@ -76,6 +76,6 @@ The adapter ignores its own and Talk system messages. It does not mark messages 
 
 ## License
 
-Copyright (c) 2025-2026 Rello <github@scherello.de>
+Copyright (c) 2025-2027 Rello <github@scherello.de>
 
 [GNU Affero General Public License v3.0](LICENSE)
